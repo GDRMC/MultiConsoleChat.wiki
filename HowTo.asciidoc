@@ -1,0 +1,34 @@
+# MultiConsoleChat
+Multi thread and multi client console chat
+
+# How-To
+Download the sources and execute the following line in your shell to compile sources in the right order
+'$ /.compile.sh'
+It may say that this program uses deprecated methods.
+
+Then start the server in a terminal:
+'$ java Server <port>'
+and start two clients:
+'$ java Client <host> <port>'
+
+# Example
+For test purposes in a localhost server, do:
+
+TERMINAL #1 Server:
+`$ ./compile.sh`
+`$ java Server 2222`
+
+TERMINAL #2 Client #1:
+`$ java Client localhost 2222`
+type
+`Client 1`
+(It will launch a new client to the localhost server where the java socket opened the port 2222, named <Client 1>)
+
+TERMINAL #3 Client #2:
+`$ java Client localhost 2222`
+type
+`Client 2`
+(It will launch a new client to the localhost server where the java socket opened the port 2222, named <Client 2>)
+
+# Client commands
+Type `/quitter` to disconnect a client
